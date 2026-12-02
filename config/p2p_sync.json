@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "topology": "p2p",
+  "mode": "sync",
+  "algorithm": "fedavg",
+  "num_agents": 8,
+  "rounds": 30,
+  "p2p_graph": "ring",
+  "local_epochs": 1,
+  "batch_size": 32,
+  "learning_rate": 0.05,
+  "data": { "total_samples": 4000, "test_samples": 1000, "partition": "iid", "noise": 2.0 }
+}

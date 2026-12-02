@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "topology": "star",
+  "mode": "sync",
+  "algorithm": "fedavg",
+  "num_agents": 8,
+  "rounds": 30,
+  "participation_fraction": 0.5,
+  "local_epochs": 1,
+  "batch_size": 32,
+  "learning_rate": 0.05,
+  "model": { "input_dim": 20, "hidden_dim": 32, "num_classes": 4 },
+  "data": { "total_samples": 4000, "test_samples": 1000, "partition": "dirichlet", "dirichlet_alpha": 0.5, "noise": 2.0 }
+}

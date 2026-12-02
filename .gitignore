@@ -1,0 +1,7 @@
+build/
+cmake-build-*/
+libtorch/
+*.csv
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "topology": "star",
+  "mode": "async",
+  "algorithm": "fedavg",
+  "num_agents": 8,
+  "rounds": 20,
+  "local_epochs": 1,
+  "batch_size": 32,
+  "learning_rate": 0.05,
+  "max_delay_ms": 5,
+  "async": { "alpha": 0.6, "staleness_exponent": 0.5 },
+  "data": { "total_samples": 4000, "test_samples": 1000, "partition": "iid", "noise": 2.0 }
+}
