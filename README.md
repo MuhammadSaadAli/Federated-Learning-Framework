@@ -117,3 +117,7 @@ Agents never touch each other's memory. Every message deep-copies its tensors, l
 - Async modes (star and P2P) depend on thread timing, so results can differ a little between runs. Sync modes (star and P2P) give the same model for the same seed.
 - Tested on Linux with GCC 13 and a CPU LibTorch 2.15 build. macOS and Windows were not tested.
 - If CMake says "CUDA cannot be found", you installed a CUDA build of torch on a machine without the CUDA toolkit. Use the CPU wheel shown above.
+
+source .venv/bin/activate
+cmake --build build -j
+./build/fl_sim --config config/star_sync.json
