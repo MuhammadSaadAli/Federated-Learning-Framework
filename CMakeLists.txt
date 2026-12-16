@@ -32,15 +32,15 @@ endif()
 
 # All framework code is header-only, so one INTERFACE target is enough.
 add_library(fl_core STATIC
-  src/core/Config.cpp
-  src/core/SimulationRunner.cpp
-  src/models/DummyMLP.cpp
-  src/data/DummyDataGenerator.cpp
-  src/aggregation/FedAvgAggregator.cpp
-  src/aggregation/AggregatorFactory.cpp
-  src/communication/InMemoryCommunicator.cpp
-  src/nodes/Agent.cpp
-  src/nodes/Server.cpp)
+  include/core/Config.cpp
+  include/core/SimulationRunner.cpp
+  include/models/DummyMLP.cpp
+  include/data/DummyDataGenerator.cpp
+  include/aggregation/FedAvgAggregator.cpp
+  include/aggregation/AggregatorFactory.cpp
+  include/communication/InMemoryCommunicator.cpp
+  include/nodes/Agent.cpp
+  include/nodes/Server.cpp)
 target_include_directories(fl_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_link_libraries(fl_core PUBLIC
   ${TORCH_LIBRARIES}
