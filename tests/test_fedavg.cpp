@@ -1,7 +1,7 @@
 // Unit tests for the building blocks: aggregation, communication, model, data, config.
 
 #include "TestHelpers.hpp"
-
+#include "aggregation/FedAvgAggregator.hpp"
 #include "aggregation/AggregatorFactory.hpp"
 #include "communication/InMemoryCommunicator.hpp"
 #include "core/Config.hpp"

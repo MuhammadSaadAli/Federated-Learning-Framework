@@ -121,3 +121,7 @@ Agents never touch each other's memory. Every message deep-copies its tensors, l
 source .venv/bin/activate
 cmake --build build -j
 ./build/fl_sim --config config/star_sync.json
+
+./build/fl_sim --config config/star_sync.json --csv star_sync.csv
+./build/fl_sim --config config/p2p_sync.json --csv p2p_sync.csv
+./build/fl_sim --config config/star_async.json --csv star_async.csv
