@@ -35,7 +35,7 @@ add_library(fl_core STATIC
   include/core/Config.cpp
   include/core/SimulationRunner.cpp
   include/models/DummyMLP.cpp
-  include/data/DummyDataGenerator.cpp
+  include/data/DataGenerator.cpp
   include/aggregation/FedAvgAggregator.cpp
   include/aggregation/AggregatorFactory.cpp
   include/communication/InMemoryCommunicator.cpp
