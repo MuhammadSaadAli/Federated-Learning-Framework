@@ -1,0 +1,21 @@
+{
+  "dataset": "mnist",
+  "data_dir": "data",
+  "topology": "p2p",
+  "mode": "sync",
+  "p2p_graph": "ring",
+  "num_clients": 4,
+  "rounds": 5,
+  "fraction": 1.0,
+  "local_epochs": 1,
+  "batch_size": 64,
+  "lr": 0.02,
+  "iid": true,
+  "dirichlet_alpha": 0.5,
+  "async_alpha": 0.6,
+  "train_limit": 8000,
+  "test_limit": 2000,
+  "base_port": 5000,
+  "seed": 42,
+  "output_dir": "results/p2p"
+}

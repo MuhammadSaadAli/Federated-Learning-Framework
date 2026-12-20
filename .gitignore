@@ -5,3 +5,18 @@ libtorch/
 .vscode/
 .idea/
 .DS_Store
+
+# Datasets are too big for GitHub
+data/
+
+# Logs and plots change with every run
+results/
+
+# Python cache and virtual environments
+__pycache__/
+.venv/
+venv/
+
+# A local LibTorch copy is very large
+libtorch/
+libtorch*.zip
