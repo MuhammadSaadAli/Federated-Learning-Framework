@@ -1,16 +1,17 @@
 build/
 cmake-build-*/
-libtorch/
-*.csv
 .vscode/
 .idea/
 .DS_Store
 
-# Datasets are too big for GitHub
-data/
+# Why "/data/": the leading slash means only the root data folder (the downloaded
+# datasets). Without it, Git also ignores include/data and src/data, which hold code.
+/data/
 
 # Logs and plots change with every run
-results/
+# Why "/results/": same reason, only the root folder
+/results/
+*.csv
 
 # Python cache and virtual environments
 __pycache__/
@@ -18,5 +19,6 @@ __pycache__/
 venv/
 
 # A local LibTorch copy is very large
+# Why one entry: libtorch/ was listed twice before
 libtorch/
 libtorch*.zip
